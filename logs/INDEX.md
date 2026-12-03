@@ -236,6 +236,11 @@
 | 2026-12-02 | synthetix | PR #236 · 자동 | [2026-12-02-pr-236-6-0-3-릴리스-준비-확장-표시-이름을-tenet으로.md](2026/2026-12-02-pr-236-6-0-3-릴리스-준비-확장-표시-이름을-tenet으로.md) |
 | 2026-12-02 | synthetix | PR #237 · 자동 | [2026-12-02-pr-237-타입-검사와-기호-평가를-typed-모듈로-분리.md](2026/2026-12-02-pr-237-타입-검사와-기호-평가를-typed-모듈로-분리.md) |
 | 2026-12-02 | synthetix | PR #238 · 자동 | [2026-12-02-pr-238-6-0-4-릴리스-준비.md](2026/2026-12-02-pr-238-6-0-4-릴리스-준비.md) |
+| 2026-12-03 | travel-discovery | PR #33 · 자동 | [2026-12-03-pr-33-show-affiliate-links-on-event-pages.md](2026/2026-12-03-pr-33-show-affiliate-links-on-event-pages.md) |
+| 2026-12-03 | travel-discovery | PR #34 · 자동 | [2026-12-03-pr-34-link-region-stays-on-event-pages.md](2026/2026-12-03-pr-34-link-region-stays-on-event-pages.md) |
+| 2026-12-03 | travel-discovery | PR #35 · 자동 | [2026-12-03-pr-35-show-affiliate-box-right-after-place-det.md](2026/2026-12-03-pr-35-show-affiliate-box-right-after-place-det.md) |
+| 2026-12-03 | travel-discovery | PR #36 · 자동 | [2026-12-03-pr-36-show-affiliate-box-on-region-theme-and-c.md](2026/2026-12-03-pr-36-show-affiliate-box-on-region-theme-and-c.md) |
+| 2026-12-03 | travel-discovery | PR #37 · 자동 | [2026-12-03-pr-37-use-search-style-titles-for-region-and-w.md](2026/2026-12-03-pr-37-use-search-style-titles-for-region-and-w.md) |
 
 ## 읽는 법
 
