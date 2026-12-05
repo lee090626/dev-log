@@ -241,6 +241,8 @@
 | 2026-12-03 | travel-discovery | PR #35 · 자동 | [2026-12-03-pr-35-show-affiliate-box-right-after-place-det.md](2026/2026-12-03-pr-35-show-affiliate-box-right-after-place-det.md) |
 | 2026-12-03 | travel-discovery | PR #36 · 자동 | [2026-12-03-pr-36-show-affiliate-box-on-region-theme-and-c.md](2026/2026-12-03-pr-36-show-affiliate-box-on-region-theme-and-c.md) |
 | 2026-12-03 | travel-discovery | PR #37 · 자동 | [2026-12-03-pr-37-use-search-style-titles-for-region-and-w.md](2026/2026-12-03-pr-37-use-search-style-titles-for-region-and-w.md) |
+| 2026-12-05 | synthetix | PR #239 · 자동 | [2026-12-05-pr-239-쓰이지-않는-synthesize-wasm-래퍼-두-개-제거.md](2026/2026-12-05-pr-239-쓰이지-않는-synthesize-wasm-래퍼-두-개-제거.md) |
+| 2026-12-05 | synthetix | PR #240 · 자동 | [2026-12-05-pr-240-테스트에서만-쓰이던-공개-api-제거.md](2026/2026-12-05-pr-240-테스트에서만-쓰이던-공개-api-제거.md) |
 
 ## 읽는 법
 
