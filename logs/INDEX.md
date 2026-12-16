@@ -273,6 +273,9 @@
 | 2026-12-14 | travel-discovery | PR #47 · 자동 | [2026-12-14-pr-47-ci-pr마다-typecheck-lint-test-실행.md](2026/2026-12-14-pr-47-ci-pr마다-typecheck-lint-test-실행.md) |
 | 2026-12-14 | travel-discovery | PR #49 · 자동 | [2026-12-14-pr-49-ci-pr마다-smoke-검증을-별도-job으로-돌린다.md](2026/2026-12-14-pr-49-ci-pr마다-smoke-검증을-별도-job으로-돌린다.md) |
 | 2026-12-14 | travel-discovery | PR #51 · 자동 | [2026-12-14-pr-51-위치-필드가-담긴-관광-데이터-스냅샷-갱신.md](2026/2026-12-14-pr-51-위치-필드가-담긴-관광-데이터-스냅샷-갱신.md) |
+| 2026-12-15 | travel-discovery | PR #52 · 자동 | [2026-12-15-pr-52-update-refresh-travel-data-yml.md](2026/2026-12-15-pr-52-update-refresh-travel-data-yml.md) |
+| 2026-12-15 | travel-discovery | PR #53 · 자동 | [2026-12-15-pr-53-ci-여행-데이터-갱신-push를-배포-키로-한다.md](2026/2026-12-15-pr-53-ci-여행-데이터-갱신-push를-배포-키로-한다.md) |
+| 2026-12-15 | dodamdodam-web | PR #238 · 자동 | [2026-12-15-pr-238-비밀번호-재설정-링크를-기본-submit-버튼에서-제외.md](2026/2026-12-15-pr-238-비밀번호-재설정-링크를-기본-submit-버튼에서-제외.md) |
 
 ## 읽는 법
 
