@@ -372,6 +372,7 @@
 | 2027-01-01 | Figma-Token-Exporter | PR #48 · 자동 | [2027-01-01-pr-48-community-설치-안내와-style-설명-맞추고-ci에-lint-추.md](2027/2027-01-01-pr-48-community-설치-안내와-style-설명-맞추고-ci에-lint-추.md) |
 | 2027-01-01 | Figma-Token-Exporter | PR #49 · 자동 | [2027-01-01-pr-49-이름이-겹쳐도-나머지-토큰을-내보냄-2-1-1.md](2027/2027-01-01-pr-49-이름이-겹쳐도-나머지-토큰을-내보냄-2-1-1.md) |
 | 2027-01-01 | Figma-Token-Exporter | PR #50 · 자동 | [2027-01-01-pr-50-figma-앱-없이-plugin을-확인하는-pnpm-verify-추가.md](2027/2027-01-01-pr-50-figma-앱-없이-plugin을-확인하는-pnpm-verify-추가.md) |
+| 2027-01-01 | travel-discovery | PR #65 · 자동 | [2027-01-01-pr-65-bing-소유-확인-태그-추가.md](2027/2027-01-01-pr-65-bing-소유-확인-태그-추가.md) |
 
 ## 읽는 법
 
