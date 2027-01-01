@@ -366,6 +366,12 @@
 | 2026-12-29 | travel-discovery | PR #62 · 자동 | [2026-12-29-pr-62-바뀐-페이지를-indexnow로-알림.md](2026/2026-12-29-pr-62-바뀐-페이지를-indexnow로-알림.md) |
 | 2026-12-29 | travel-discovery | PR #63 · 자동 | [2026-12-29-pr-63-핵심-작업의-단계-수를-절반으로-줄임.md](2026/2026-12-29-pr-63-핵심-작업의-단계-수를-절반으로-줄임.md) |
 | 2026-12-31 | Figma-Token-Exporter | PR #46 · 자동 | [2026-12-31-pr-46-설정과-토큰-반영-단계-축소.md](2026/2026-12-31-pr-46-설정과-토큰-반영-단계-축소.md) |
+| 2027-01-01 | travel-discovery | PR #64 · 자동 | [2027-01-01-pr-64-agents-md를-명령과-구조-중심으로-정리.md](2027/2027-01-01-pr-64-agents-md를-명령과-구조-중심으로-정리.md) |
+| 2027-01-01 | Figma-Token-Exporter | PR #47 · 자동 | [2027-01-01-pr-47-claude-md-추가.md](2027/2027-01-01-pr-47-claude-md-추가.md) |
+| 2027-01-01 | Tenet | PR #309 · 자동 | [2027-01-01-pr-309-claude-md-추가.md](2027/2027-01-01-pr-309-claude-md-추가.md) |
+| 2027-01-01 | Figma-Token-Exporter | PR #48 · 자동 | [2027-01-01-pr-48-community-설치-안내와-style-설명-맞추고-ci에-lint-추.md](2027/2027-01-01-pr-48-community-설치-안내와-style-설명-맞추고-ci에-lint-추.md) |
+| 2027-01-01 | Figma-Token-Exporter | PR #49 · 자동 | [2027-01-01-pr-49-이름이-겹쳐도-나머지-토큰을-내보냄-2-1-1.md](2027/2027-01-01-pr-49-이름이-겹쳐도-나머지-토큰을-내보냄-2-1-1.md) |
+| 2027-01-01 | Figma-Token-Exporter | PR #50 · 자동 | [2027-01-01-pr-50-figma-앱-없이-plugin을-확인하는-pnpm-verify-추가.md](2027/2027-01-01-pr-50-figma-앱-없이-plugin을-확인하는-pnpm-verify-추가.md) |
 
 ## 읽는 법
 
